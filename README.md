@@ -29,4 +29,8 @@ https://alun.space
 
 ## Release status
 
-Public preview v0.1. A reuse license is pending maintainer approval; this preview is not yet an open-source licensed release.
+Public edition v0.1 — released 9 December 2026.
+
+## License
+
+The original instructional content is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with appropriate attribution, a license link and an indication of changes. See [LICENSE](LICENSE).
