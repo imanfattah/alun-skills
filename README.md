@@ -1,2 +1,32 @@
-# alun-skills
-Reusable AI agent skills for music, arts and cultural practitioners.
+# ALUN — Event Production Skill
+
+A reusable agent skill for cultural practitioners, music communities and independent event organizers.
+
+Developed from ALUN's event production workflow, the public edition helps turn an event idea into a coordinated plan, manage registration and communications, and document what was learned.
+
+## Start here
+
+1. Open or download [`SKILL.md`](skills/event-production/SKILL.md).
+2. If your AI assistant supports skills, import it using that assistant's documented skill workflow. Otherwise, attach or paste the file into a conversation and ask the assistant to follow it.
+3. Describe an event, including its purpose, date, audience, venue, budget and current progress. Include existing materials only if you have permission to share them.
+4. Review drafts and decisions before the assistant sends messages, publishes information, spends money, or changes live systems.
+
+Example prompt:
+
+> Use this Event Production Skill to help organize a small community music workshop. We have a tentative venue and a maximum capacity of 40 people. Prepare a planning brief, timeline, registration approach, facilitator guide, and a final readiness checklist. Do not send invitations or publish anything yet.
+
+## Adapt it
+
+Fork or download the repository, edit the workflow for your own community, language and tools, and propose improvements through the repository's contribution workflow. A GitHub account is only needed for GitHub actions such as forking and contributing; downloading a public file does not require an additional event RSVP or email submission.
+
+This skill contains instructions, not an executable event management application. Actual actions depend on the assistant, connected tools, permissions, and user approval. Keep attendee records, credentials, private documents, and consent-sensitive information out of public contributions.
+
+## About ALUN
+
+Where music, technology and institutions meet.
+
+https://alun.space
+
+## Release status
+
+Public preview v0.1. A reuse license is pending maintainer approval; this preview is not yet an open-source licensed release.
