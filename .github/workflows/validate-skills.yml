@@ -1,0 +1,35 @@
+name: Validate skills
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check skill metadata and required files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          for required in ("README.md", "LICENSE", "CONTRIBUTING.md", "SECURITY.md", "CHANGELOG.md"):
+              assert Path(required).is_file(), required
+          skills = sorted(Path("skills").glob("*/SKILL.md"))
+          assert skills, "No skills found"
+          for path in skills:
+              content = path.read_text(encoding="utf-8")
+              parts = content.split("---", 2)
+              assert len(parts) == 3 and parts[0] == "", f"Missing frontmatter: {path}"
+              metadata = parts[1]
+              name = re.search(r"^name: (.+)$", metadata, re.M)
+              desc = re.search(r"^description: (.+)$", metadata, re.M)
+              assert name and name.group(1) == path.parent.name, f"Name mismatch: {path}"
+              assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name.group(1)) and len(name.group(1)) <= 64, path
+              assert desc and 0 < len(desc.group(1)) <= 1024, f"Invalid description: {path}"
+              assert parts[2].strip(), f"Empty instructions: {path}"
+              assert (path.parent / "evaluation.md").is_file(), f"Missing evaluation: {path}"
+              print("Validated", path)
+          PY
