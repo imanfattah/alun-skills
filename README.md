@@ -41,7 +41,7 @@ https://alun.space
 
 ## Release status
 
-Event Production public edition v0.1 — documented 9 December 2026. See [CHANGELOG.md](CHANGELOG.md). A tagged GitHub release is not yet established.
+Event Production v0.1.0 release candidate. See [CHANGELOG.md](CHANGELOG.md) and the [fictional behavioral evaluation record](skills/event-production/evaluation-results-2026-12-11.md). Ten scenarios passed on Codex CLI with GPT-6.2 Sol; other assistants and live integrations are not certified. A tagged GitHub release requires maintainer approval.
 
 ## License
 
