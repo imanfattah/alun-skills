@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Clarified physical overcapacity reporting, external-action authorization and untrusted document handling.
+
 - Repository catalogue, contribution and privacy guidance.
 - Fictional Event Production evaluation scenarios and structural validation proposal.
 
